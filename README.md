@@ -19,7 +19,7 @@
 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/Peixoot/laravel-ecommerce.git
+https://github.com/Matheus1Oliveira/Laravel-Softwares.git
 cd laravel-ecommerce
 ```
 
